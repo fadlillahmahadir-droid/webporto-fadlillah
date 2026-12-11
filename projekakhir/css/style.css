@@ -1,0 +1,160 @@
+/* ===== 1. PENGATURAN DASAR ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* padding tidak menambah lebar elemen */
+}
+
+body {
+  background: #000; /* latar luar warna hitam */
+  font-family: Arial, sans-serif;
+  color: white;
+  display: flex; /* flex dipakai untuk menaruh kartu di tengah */
+  justify-content: center;
+}
+
+html {
+  scroll-behavior: smooth; /* klik menu -> scroll-nya halus */
+}
+
+/* ===== 2. KARTU UTAMA ===== */
+.kartu {
+  width: 100%;
+
+  background: #3d5a73; /* biru keabuan */
+  border-radius: 20px;
+  padding: 30px 20px 60px;
+  position: relative; /* supaya bintang & foto bisa diposisikan di dalamnya */
+  overflow: hidden; /* bagian yang keluar kartu dipotong */
+}
+
+/* Semua judul section (About Me, Skills, dst) */
+h2 {
+  text-align: center;
+  font-size: 15px;
+  font-weight: normal;
+  margin-bottom: 40px;
+}
+
+section {
+  margin-top: 60px;
+}
+
+/* ===== 3. BAGIAN ATAS (menu + foto) ===== */
+.atas {
+  position: center;
+  height: 100px;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+  background: #4a6882;
+  padding: 14px 20px;
+  border-radius: 30px;
+  width: fit-content; /* lebar menu mengikuti isinya */
+}
+
+.menu a {
+  color: white;
+  text-decoration: none; /* hilangkan garis bawah link */
+  font-size: 11px;
+}
+
+/* Foto profil bulat */
+.foto {
+  position: absolute;
+  top: 50px;
+  right: 50px;
+  width: 65px;
+  height: 65px;
+  border-radius: 100%;
+  object-fit: cover;
+  border: none;
+  align-items: center;
+}
+
+/* ===== 4. ABOUT ME ===== */
+.kotak-about {
+  background: #4a6882;
+  border-radius: 15px;
+  padding: 12px 10px;
+}
+
+.kotak-about p {
+  font-size: 13px;
+  line-height: 2; /* jarak antar baris */
+}
+
+/* ===== 5. SKILLS ===== */
+.baris-skill {
+  display: flex;
+  justify-content: space-around; /* 3 skill dibagi rata */
+}
+
+.skill {
+  text-align: center;
+}
+
+.skill img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.skill p {
+  font-size: 13px;
+}
+
+/* ===== 6. CERTIFICATES ===== */
+.baris-sertifikat {
+  display: flex;
+  justify-content: space-around;
+}
+
+.sertifikat {
+  text-align: center;
+}
+
+.sertifikat img {
+  width: 135px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Tombol bulat kecil di bawah sertifikat */
+.label {
+  background: #4a6882;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* ===== 7. CONTACT ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form input {
+  background: #4a6882;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  color: white;
+  font-size: 13px;
+}
+
+.form input::placeholder {
+  color: #dbe6ef;
+}
+
+.form input:focus {
+  outline: 2px solid white;
+}
